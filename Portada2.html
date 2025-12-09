@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diario del Cazador - Hollow Knight</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    /* Layout general */
+    .container {
+      display: flex;
+      min-height: 100vh;
+      background: rgba(0,0,0,0.5); /* oscurece para que el texto se vea encima del fondo */
+    }
+
+    /* Menú lateral */
+    .sidebar {
+      width: 250px;
+      background: #0c0c0cdd;
+      padding: 20px;
+      box-sizing: border-box;
+      color: white;
+    }
+
+    .sidebar h2 {
+      font-size: 20px;
+      margin-top: 0;
+    }
+
+    .menu button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: none;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    /* Colores representativos */
+    .btn-cruces {
+      background: #3b5ea1; /* azul gastado, Cruces Olvidados */
+    }
+
+    .btn-sendero {
+      background: #4caf50; /* verde vibrante, Sendero Verde */
+    }
+
+    /* Contenido principal */
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+      color: white;
+    }
+
+    .bicho {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+
+    .bicho img {
+      width: 200px;
+      display: block;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body style="background-image: url('PORTADA_FONDO');">
+  <header style="position: relative; height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; background: #1a1a1a;">
+  <!-- Para reemplazar fondo: cambia #1a1a1a por: background-image: url('RUTA_DE_TU_IMAGEN'); -->
+
+  <div style="position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.4); padding: 10px 20px; border-radius: 10px; backdrop-filter: blur(5px); cursor: pointer;">
+    <span style="font-size: 20px;">☰ Menú</span>
+  </div>
+
+  <h1 style="font-size: 50px; font-family: 'Cinzel', serif; text-shadow: 0 0 15px #ffffff, 0 0 25px #8aaaff; letter-spacing: 3px;">
+    DIARIO DEL CAZADOR
+  </h1>
+</header>
+<div class="container">
+<!-- resto del contenido original -->
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="content">
+      <h1>Diario del Cazador</h1>
+      <p>Selecciona una estación en el menú para ver los bichos y su descripción.</p>
+
+      <!-- EJEMPLO DE ENTRADA -->
+      <div class="bicho">
+        <img src="IMAGEN_DEL_BICHO" alt="Bicho ejemplo" />
+        <h3>Nombre del Bicho</h3>
+        <p>Descripción del bicho tomada del Diario del Cazador.</p>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
